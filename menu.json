@@ -1,0 +1,45 @@
+{
+  "_howto": "OWNER: this is the whole menu. Edit names/prices/notes, add or remove items, then save (GitHub app on your phone → edit → commit; site updates in ~30s). A section with \"special\": true shows as the highlighted Today's Specials board.",
+  "updated": "Friday 12 June",
+  "sections": [
+    {
+      "title": "Today's Specials",
+      "special": true,
+      "items": [
+        { "name": "Scampi & chips", "price": "£8.50", "note": "while it lasts" },
+        { "name": "Homemade fishcake & chips", "price": "£6.20" }
+      ]
+    },
+    {
+      "title": "Fish",
+      "items": [
+        { "name": "Cod & chips", "price": "£9.20", "note": "regular" },
+        { "name": "Large cod & chips", "price": "£10.80" },
+        { "name": "Haddock & chips", "price": "£9.60" },
+        { "name": "Plaice & chips", "price": "£9.40", "note": "the house name, the house favourite" },
+        { "name": "Battered sausage & chips", "price": "£5.60" }
+      ]
+    },
+    {
+      "title": "Chips & Sides",
+      "items": [
+        { "name": "Chips", "price": "£3.00", "note": "regular" },
+        { "name": "Large chips", "price": "£4.00" },
+        { "name": "Mushy peas", "price": "£1.40" },
+        { "name": "Curry sauce", "price": "£1.40" },
+        { "name": "Pickled onion / egg", "price": "£1.00" },
+        { "name": "Bread & butter", "price": "£1.20" }
+      ]
+    },
+    {
+      "title": "Pies & Extras",
+      "items": [
+        { "name": "Steak & kidney pie", "price": "£4.80" },
+        { "name": "Chicken & mushroom pie", "price": "£4.80" },
+        { "name": "Saveloy", "price": "£3.20" },
+        { "name": "Kids' box — small fish, chips & a drink", "price": "£5.50" },
+        { "name": "Cans", "price": "£1.30" }
+      ]
+    }
+  ]
+}
